@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "837882141909",
+    "project_id": "expense-tracker-a74dd",
+    "storage_bucket": "expense-tracker-a74dd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:837882141909:android:74acc659e5b3c26ec3965c",
+        "android_client_info": {
+          "package_name": "com.traka.expensetracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "837882141909-5fcn5jm8pb43gheo07g5u1j251mt0dv0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAW49YkJvKE9yPBNZgKMh55rTWt0nHFgM8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "837882141909-5fcn5jm8pb43gheo07g5u1j251mt0dv0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "837882141909-e0dnevhbmgdj0kefst83qdccoaathia5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.traka.expensetracker"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

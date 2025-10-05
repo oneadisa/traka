@@ -1,30 +1,57 @@
 {
   "expo": {
-    "name": "expense-tracker",
-    "slug": "expense-tracker",
+    "name": "Traka",
+    "slug": "traka",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/traka-high-resolution-logo.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/traka-high-resolution-logo.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#2d5a3d"
     },
     "ios": {
+      "bundleIdentifier": "com.traka.expensetracker",
       "supportsTablet": true
     },
     "android": {
+      "package": "com.traka.expensetracker",
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "foregroundImage": "./assets/traka-high-resolution-logo.png",
+        "backgroundColor": "#2d5a3d"
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/traka-high-resolution-logo.png"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "@react-native-google-signin/google-signin",
+        {
+          "iosUrlScheme": "com.googleusercontent.apps.837882141909-e0dnevhbmgdj0kefst83qdccoaathia5",
+          "androidClientId": "837882141909-t74kblvl8jj5cm1nubhk6rccn2q7lr0t.apps.googleusercontent.com"
+        }
+      ]
+    ],
+      "extra": {
+        "googleSignIn": {
+          "iosClientId": "837882141909-e0dnevhbmgdj0kefst83qdccoaathia5.apps.googleusercontent.com",
+          "androidClientId": "837882141909-t74kblvl8jj5cm1nubhk6rccn2q7lr0t.apps.googleusercontent.com"
+        },
+      "verifyUrl": "http://192.168.1.97:3002/verify-account",
+      "fireTxnUrl": "http://192.168.1.97:3002/fire-transaction",
+      "defaultCurrency": "NGN",
+      "firebase": {
+        "projectId": "expense-tracker-a74dd"
+      },
+      "eas": {
+        "projectId": "aeb90013-98ac-4e69-b98e-d45a0037a8dc"
+      }
     }
   }
 }
